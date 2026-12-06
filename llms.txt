@@ -1,0 +1,36 @@
+---
+layout: null
+---
+# {{ site.title }}
+
+> {{ site.description | strip_newlines | strip }} A family business with {{ site.stats.customers }} customers across {{ site.stats.states }} states in India.
+
+- Address: {{ site.company.address_lines | join: ", " }}
+- Hours: {{ site.company.hours }}
+- Phone: {{ site.company.phone }}
+- Email: {{ site.company.email }}
+- WhatsApp for quotes: https://wa.me/{{ site.company.whatsapp }}
+
+## Main pages
+
+- [Home]({{ site.url }}/): About us, recognition, FAQ and contact
+- [Products]({{ site.url }}/products/): Full catalogue by category
+- [Brands]({{ site.url }}/brands/): Authorized distributorships and what we stock for each brand
+
+## Product categories
+{% for g in site.data.catalog %}
+### {{ g.name }}
+{% for c in g.categories %}
+- [{{ c.title }}]({{ site.url }}{{ c.url }}): {{ c.items | map: "name" | uniq | join: ", " }}
+{%- endfor %}
+{% endfor %}
+## Authorized distributor for
+{% for b in site.data.brands.authorized %}
+- {{ b.name }}: {{ b.summary }}
+{%- endfor %}
+
+## Frequently asked questions
+{% for f in site.data.faq %}
+**{{ f.q }}**
+{{ f.a }}
+{% endfor %}

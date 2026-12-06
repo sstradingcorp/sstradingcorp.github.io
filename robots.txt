@@ -1,0 +1,9 @@
+---
+layout: null
+---
+# Search engines and AI assistants (ChatGPT, Claude, Perplexity, Gemini, Copilot
+# and others) are all welcome to read this site, so customers can find us.
+User-agent: *
+Allow: /
+
+Sitemap: {{ site.url }}/sitemap.xml

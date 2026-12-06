@@ -57,7 +57,10 @@ address { font-style: normal; }
 .link-arrow:hover .icon { transform: translateX(4px); }
 
 /* Header */
-.site-header { position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, .92); backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid transparent; transition: border-color .2s, box-shadow .2s; }
+.site-header { position: sticky; top: 0; z-index: 50; border-bottom: 1px solid transparent; transition: border-color .2s, box-shadow .2s; }
+/* The frosted background sits on a pseudo-element: a backdrop-filter on the header itself would
+   trap the fixed-position mobile menu inside the 64px header and cut it off. */
+.site-header::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(255, 255, 255, .92); backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px); }
 .site-header.scrolled { border-color: var(--line); box-shadow: 0 4px 20px rgba(22, 25, 29, .06); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); gap: 1rem; }
 .brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--ink); }
@@ -182,6 +185,15 @@ address { font-style: normal; }
 .marquee img { max-height: 56px; width: auto; object-fit: contain; }
 @keyframes marquee { to { transform: translateX(calc(-50% - .5rem)); } }
 
+/* FAQ */
+.faq-list { max-width: 860px; display: grid; gap: .75rem; }
+.faq-list details { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--white); }
+.faq-list summary { cursor: pointer; list-style: none; padding: 1rem 3rem 1rem 1.25rem; font-weight: 700; color: var(--ink); position: relative; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: "+"; position: absolute; right: 1.25rem; top: 50%; transform: translateY(-50%); font-size: 1.4rem; font-weight: 400; color: var(--orange-dark); }
+.faq-list details[open] summary::after { content: "\2212"; }
+.faq-list details p { margin: 0; padding: 0 1.25rem 1.1rem; color: var(--muted); }
+
 /* Contact */
 .contact { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(2rem, 5vw, 4rem); align-items: stretch; }
 .contact-copy > p { color: var(--muted); }
@@ -295,6 +307,7 @@ address { font-style: normal; }
   .nav-toggle { display: inline-flex; }
   .site-nav { position: fixed; inset: var(--header-h) 0 0; background: var(--white); flex-direction: column; align-items: stretch; gap: 0; padding: 1rem 1.25rem 2rem; overflow-y: auto; opacity: 0; transform: translateY(-12px); visibility: hidden; transition: opacity .25s ease, transform .25s ease, visibility .25s; }
   .nav-open .site-nav { opacity: 1; transform: none; visibility: visible; }
+  .nav-open .site-header::before { background: var(--white); }
   .nav-open { overflow: hidden; }
   .site-nav > ul { flex-direction: column; align-items: stretch; }
   .nav-link { padding: .9rem .25rem; font-size: 1.15rem; border-bottom: 1px solid var(--line); border-radius: 0; }
@@ -304,7 +317,8 @@ address { font-style: normal; }
   .submenu-toggle .icon { width: 22px; height: 22px; transition: transform .2s; }
   .submenu-toggle[aria-expanded="true"] .icon { transform: rotate(180deg); }
   .mega, .has-menu:hover .mega, .has-menu:focus-within .mega { position: static; width: 100%; transform: none; padding: 0; opacity: 1; visibility: visible; display: none; transition: none; }
-  .mega.open { display: block; }
+  .has-menu .mega.open, .has-menu:hover .mega.open, .has-menu:focus-within .mega.open { display: block; }
+  .nav-open .wa-float { display: none; }
   .mega-grid { grid-template-columns: 1fr 1fr; box-shadow: none; border: 0; padding: 1rem 0; border-radius: 0; }
   .nav-cta { margin-top: 1.5rem; }
   .hero-inner { grid-template-columns: 1fr; }

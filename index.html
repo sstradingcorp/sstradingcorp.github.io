@@ -142,6 +142,23 @@ body_class: home
   </div>
 </section>
 
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="container faq">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faq-title">Questions customers ask us</h2>
+    </div>
+    <div class="faq-list" data-reveal>
+      {%- for f in site.data.faq %}
+      <details{% if forloop.first %} open{% endif %}>
+        <summary>{{ f.q }}</summary>
+        <p>{{ f.a }}</p>
+      </details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
 <section class="section section-tint" id="contact" aria-labelledby="contact-title">
   <div class="container contact">
     <div class="contact-copy" data-reveal>
