@@ -1,48 +1,48 @@
-# Authorized dealerships. "stock" lists catalogue category slugs from catalog.yml.
-# The "stock" lines are a first guess: please confirm or correct them.
+# Authorized dealerships. "stock" lists the catalogue category slugs (from catalog.yml)
+# that we stock as authorized dealers for each brand. Other ranges are available to order.
 authorized:
   - slug: emkay
     name: Emkay Tools
     logo: /assets/img/dealerships/emkay-logo-2.webp
     url: https://emkaytools.com/
-    summary: HSS cutting tools made in India, used in toolrooms and production lines across the country.
-    stock: [taps, drills, reaming, end-mills]
+    summary: Indian-made HSS taps trusted in toolrooms and production lines across the country.
+    stock: [taps]
   - slug: osg
     name: OSG
     logo: /assets/img/dealerships/osg-logo-2.webp
     url: https://osg-india.com/
     summary: Japanese precision taps, drills and end mills for high-performance machining.
-    stock: [taps, drills, end-mills, thread-mills]
+    stock: [taps, drills, end-mills]
   - slug: dormer
     name: Dormer Pramet
     logo: /assets/img/dealerships/dormer-logo-2.webp
     url: https://www.dormerpramet.com/in/en/MRO
-    summary: Global range of round tools for drilling, threading, milling and reaming.
-    stock: [drills, taps, end-mills, reaming, center-drill]
+    summary: Global round-tool brand for drilling, centre drilling and deburring.
+    stock: [drills, center-drill, rotary-burrs]
   - slug: miranda
     name: Miranda
     logo: /assets/img/dealerships/miranda-logo.webp
     url: https://dormerpramet.com/in/en/miranda
     summary: Trusted Indian HSS and cobalt cutting tools from the Dormer Pramet family.
-    stock: [drills, end-mills, taps]
+    stock: [drills, reaming, end-mills, taps, center-drill, tool-bits, rotary-burrs]
   - slug: cp-gratex
     name: CP Gratex
     logo: /assets/img/dealerships/cp-grat-ex-logo-2.webp
     url: http://deburringtools.com/
-    summary: Smart deburring tools for hand and machine deburring.
+    summary: Smart deburring tools and countersinks for hand and machine deburring.
     stock: [hand-deburring-tools, countersinking]
   - slug: hittco
     name: Hittco
     logo: /assets/img/dealerships/hittco-logo.webp
     url: https://hittco.com/
-    summary: ISO 9001 certified maker of HSS drills and cutting tools.
-    stock: [drills]
+    summary: ISO 9001 certified maker of HSS drills and reamers.
+    stock: [drills, reaming]
   - slug: crystal
     name: Crystal
     logo: /assets/img/dealerships/armatech-logo-2.webp
     url: https://www.armatechassociates.com/
-    summary: Cutting tools made in India since 1980.
-    stock: [taps, dies]
+    summary: Toolroom accessories, made in India since 1980.
+    stock: [tool-room-accessories]
   - slug: turnmax
     name: Turnmax
     logo: /assets/img/dealerships/tunrmax-logo.webp

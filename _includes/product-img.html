@@ -1,0 +1,5 @@
+{%- if include.src -%}
+<img src="{{ include.src }}" alt="{{ include.alt }}" loading="{{ include.loading | default: 'lazy' }}" width="{{ include.w | default: 360 }}" height="{{ include.h | default: 270 }}">
+{%- else -%}
+<span class="ph"><img src="/assets/img/logo/sstc-mark.svg" alt="" width="60" height="80"><span>Photo coming soon</span></span>
+{%- endif -%}

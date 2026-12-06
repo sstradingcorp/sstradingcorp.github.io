@@ -10,6 +10,7 @@ description: S S Trading Corporation is an authorized distributor for Emkay Tool
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Brands</span></nav>
     <h1>Authorized distributor for leading tool brands</h1>
     <p>When you buy from an authorized distributor, you get genuine tools with full manufacturer backing. We have represented these brands in Bengaluru for years, and they have recognised us for it.</p>
+    <p>Each brand below lists the ranges we stock as an authorized distributor. Other ranges from these brands can be ordered on request, and the rest of our catalogue comes from the <a href="#others">other brands we supply</a>.</p>
   </div>
 </section>
 
@@ -31,7 +32,7 @@ description: S S Trading Corporation is an authorized distributor for Emkay Tool
           <h2>{{ b.name }}</h2>
           <p>{{ b.summary }}</p>
           {%- if b.stock %}
-          <p class="label">What we stock</p>
+          <p class="label">Stocked as authorized distributor</p>
           <ul class="chips">
             {%- for s in b.stock %}{% assign c = cats | where: "slug", s | first %}{% if c %}<li><a href="{{ c.url }}">{{ c.title }}</a></li>{% endif %}{% endfor %}
           </ul>
@@ -54,7 +55,7 @@ description: S S Trading Corporation is an authorized distributor for Emkay Tool
   </div>
 </section>
 
-<section class="section section-tint section-tight">
+<section class="section section-tint section-tight" id="others">
   <div class="container">
     <h2 class="h3">We also supply</h2>
     <ul class="logo-grid logo-grid-sm">

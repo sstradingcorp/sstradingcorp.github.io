@@ -146,6 +146,15 @@
     items:
     - name: "Slitting Saws"
       img: /assets/img/products/milling/slitting-saws/slitting-saws.webp
+- slug: turning
+  name: "Turning"
+  description: "Tool bits for lathe turning, facing and form tools."
+  categories:
+  - slug: tool-bits
+    title: "Tool Bits"
+    url: /products/turning/tool-bits.html
+    items:
+    - name: "Tool Bits"
 - slug: deburring
   name: "Deburring"
   description: "Rotary burrs and hand deburring tools for a clean, safe finish."

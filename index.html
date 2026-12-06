@@ -60,7 +60,7 @@ body_class: home
       {%- for g in site.data.catalog %}
       {%- assign first = g.categories[0].items[0] %}
       <article class="group-card" data-reveal>
-        <a class="group-media" href="/products/#{{ g.slug }}" tabindex="-1" aria-hidden="true"><img src="{{ first.img }}" alt="" loading="lazy" width="360" height="270"></a>
+        <a class="group-media" href="/products/#{{ g.slug }}" tabindex="-1" aria-hidden="true">{% include product-img.html src=first.img alt="" %}</a>
         <div class="group-body">
           <h3><a href="/products/#{{ g.slug }}">{{ g.name }}</a></h3>
           <p>{{ g.description }}</p>

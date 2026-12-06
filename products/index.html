@@ -24,7 +24,7 @@ description: Cutting tools, measuring instruments, abrasives, gauges, pneumatics
     <div class="cat-grid">
       {%- for c in g.categories %}
       <a class="cat-card" href="{{ c.url }}" data-reveal>
-        <span class="cat-media"><img src="{{ c.items[0].img }}" alt="" loading="lazy" width="300" height="225"></span>
+        <span class="cat-media">{% assign ci = c.items | first %}{% include product-img.html src=ci.img alt="" w=300 h=225 %}</span>
         <span class="cat-body"><strong>{{ c.title }}</strong><span>{{ c.items.size }} product line{% if c.items.size != 1 %}s{% endif %} {% include icon.html name="arrow" %}</span></span>
       </a>
       {%- endfor %}

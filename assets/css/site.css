@@ -127,7 +127,7 @@ address { font-style: normal; }
 .logo-grid-sm img { max-height: 54px; }
 
 /* Product groups (home) */
-.group-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+.group-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
 .group-card { display: flex; flex-direction: column; background: var(--white); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); transition: transform .25s, box-shadow .25s; }
 .group-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
 .group-media { display: block; aspect-ratio: 4 / 3; background: var(--white); border-bottom: 1px solid var(--line); overflow: hidden; }
@@ -191,6 +191,9 @@ address { font-style: normal; }
 .contact-list a { font-weight: 600; }
 .map { min-height: 360px; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); background: #e6e8eb; }
 .map iframe { width: 100%; height: 100%; min-height: 360px; border: 0; display: block; }
+
+.ph { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5rem; width: 100%; height: 100%; background: var(--tint); color: var(--muted); font-size: .85rem; }
+.ph img { width: 48px !important; height: auto !important; padding: 0 !important; opacity: .45; }
 
 /* Inner pages */
 .page-hero { background: linear-gradient(160deg, var(--navy) 0%, var(--navy-deep) 100%); color: #c8ccd2; padding: clamp(2.5rem, 6vw, 4rem) 0 clamp(2rem, 4vw, 2.75rem); position: relative; overflow: hidden; }

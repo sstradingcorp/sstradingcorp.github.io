@@ -21,7 +21,7 @@ layout: default
     <div class="product-grid">
       {%- for it in c.items %}
       <article class="product" data-reveal>
-        <div class="product-media"><img src="{{ it.img }}" alt="{{ it.name }}" loading="{% if forloop.index < 4 %}eager{% else %}lazy{% endif %}" width="360" height="270"></div>
+        <div class="product-media">{%- if forloop.index < 4 %}{% assign ld = "eager" %}{% else %}{% assign ld = "lazy" %}{% endif %}{% include product-img.html src=it.img alt=it.name loading=ld %}</div>
         <div class="product-body">
           <h2>{{ it.name }}</h2>
           {%- if it.materials %}
