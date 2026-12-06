@@ -154,7 +154,12 @@
     title: "Tool Bits"
     url: /products/turning/tool-bits.html
     items:
-    - name: "Tool Bits"
+    - name: "Round Tool Bits (Rods)"
+      img: /assets/img/products/turning/tool-bits/round-tool-bits.webp
+    - name: "Flat Tool Bits"
+      img: /assets/img/products/turning/tool-bits/flat-tool-bits.webp
+    - name: "Square Tool Bits"
+      img: /assets/img/products/turning/tool-bits/square-tool-bits.webp
 - slug: deburring
   name: "Deburring"
   description: "Rotary burrs and hand deburring tools for a clean, safe finish."
