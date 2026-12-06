@@ -1,0 +1,35 @@
+---
+layout: default
+title: Products
+description: Cutting tools, measuring instruments, abrasives, gauges, pneumatics and toolroom supplies from leading brands, stocked in Peenya, Bengaluru.
+---
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Products</span></nav>
+    <h1>Our products</h1>
+    <p>Over {{ site.stats.categories }} categories of tools and supplies for metalworking. Pick a category to see what we stock, then ask for a quote on WhatsApp.</p>
+    <ul class="tabs">
+      {%- for g in site.data.catalog %}<li><a href="#{{ g.slug }}">{{ g.name }}</a></li>{% endfor %}
+    </ul>
+  </div>
+</section>
+<div class="section section-tight">
+  <div class="container">
+  {%- for g in site.data.catalog %}
+  <section class="catalog-group" id="{{ g.slug }}" aria-labelledby="{{ g.slug }}-h">
+    <div class="catalog-head" data-reveal>
+      <h2 id="{{ g.slug }}-h">{{ g.name }}</h2>
+      <p>{{ g.description }}</p>
+    </div>
+    <div class="cat-grid">
+      {%- for c in g.categories %}
+      <a class="cat-card" href="{{ c.url }}" data-reveal>
+        <span class="cat-media"><img src="{{ c.items[0].img }}" alt="" loading="lazy" width="300" height="225"></span>
+        <span class="cat-body"><strong>{{ c.title }}</strong><span>{{ c.items.size }} product line{% if c.items.size != 1 %}s{% endif %} {% include icon.html name="arrow" %}</span></span>
+      </a>
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endfor %}
+  </div>
+</div>

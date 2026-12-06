@@ -1,0 +1,65 @@
+# Authorized dealerships. "stock" lists catalogue category slugs from catalog.yml.
+# The "stock" lines are a first guess: please confirm or correct them.
+authorized:
+  - slug: emkay
+    name: Emkay Tools
+    logo: /assets/img/dealerships/emkay-logo-2.webp
+    url: https://emkaytools.com/
+    summary: HSS cutting tools made in India, used in toolrooms and production lines across the country.
+    stock: [taps, drills, reaming, end-mills]
+  - slug: osg
+    name: OSG
+    logo: /assets/img/dealerships/osg-logo-2.webp
+    url: https://osg-india.com/
+    summary: Japanese precision taps, drills and end mills for high-performance machining.
+    stock: [taps, drills, end-mills, thread-mills]
+  - slug: dormer
+    name: Dormer Pramet
+    logo: /assets/img/dealerships/dormer-logo-2.webp
+    url: https://www.dormerpramet.com/in/en/MRO
+    summary: Global range of round tools for drilling, threading, milling and reaming.
+    stock: [drills, taps, end-mills, reaming, center-drill]
+  - slug: miranda
+    name: Miranda
+    logo: /assets/img/dealerships/miranda-logo.webp
+    url: https://dormerpramet.com/in/en/miranda
+    summary: Trusted Indian HSS and cobalt cutting tools from the Dormer Pramet family.
+    stock: [drills, end-mills, taps]
+  - slug: cp-gratex
+    name: CP Gratex
+    logo: /assets/img/dealerships/cp-grat-ex-logo-2.webp
+    url: http://deburringtools.com/
+    summary: Smart deburring tools for hand and machine deburring.
+    stock: [hand-deburring-tools, countersinking]
+  - slug: hittco
+    name: Hittco
+    logo: /assets/img/dealerships/hittco-logo.webp
+    url: https://hittco.com/
+    summary: ISO 9001 certified maker of HSS drills and cutting tools.
+    stock: [drills]
+  - slug: crystal
+    name: Crystal
+    logo: /assets/img/dealerships/armatech-logo-2.webp
+    url: https://www.armatechassociates.com/
+    summary: Cutting tools made in India since 1980.
+    stock: [taps, dies]
+  - slug: turnmax
+    name: Turnmax
+    logo: /assets/img/dealerships/tunrmax-logo.webp
+    url: http://turnmax.in/
+    summary: Toolroom and machine accessories for turning and milling.
+    stock: [tool-room-accessories]
+
+others:
+  - { name: Insize, logo: /assets/img/other-brands/insize.webp }
+  - { name: Janatics, logo: /assets/img/other-brands/janatics.webp }
+  - { name: Noga, logo: /assets/img/other-brands/noga.webp }
+  - { name: Carmex, logo: /assets/img/other-brands/carmex.webp }
+  - { name: 3M, logo: /assets/img/other-brands/3m.webp }
+  - { name: CUMI, logo: /assets/img/other-brands/cumi.webp }
+  - { name: Grindwell Norton, logo: /assets/img/other-brands/grindwell.webp }
+  - { name: Unbrako, logo: /assets/img/other-brands/unbrako.webp }
+  - { name: Metrix, logo: /assets/img/other-brands/metrix.webp }
+  - { name: Baker, logo: /assets/img/other-brands/baker.webp }
+  - { name: Kristeel, logo: /assets/img/other-brands/kristeel.webp }
+  - { name: Loctite, logo: /assets/img/other-brands/loctite.webp }

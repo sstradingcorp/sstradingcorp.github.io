@@ -1,0 +1,33 @@
+title: S S Trading Corporation
+tagline: Precision Tools, Trusted Since 1974
+description: >-
+  Authorized distributor of cutting tools, measuring instruments, abrasives and
+  toolroom supplies in Peenya, Bengaluru. Serving manufacturing industry since 1974.
+url: https://sstradingcorp.com
+founded: 1974
+
+company:
+  phone: "+91 99001 17407"
+  phone_link: "+919900117407"
+  email: info@sstradingcorp.com
+  whatsapp: "919845075041"
+  address_lines:
+    - "#2, 1st floor, Special Plot No.19, TVS Cross, 1st Stage"
+    - "Peenya Industrial Estate, Bengaluru 560 058"
+  hours: "Monday to Saturday, 9:30 AM to 6:30 PM"
+  maps: "https://www.google.com/maps/search/?api=1&query=S+S+Trading+Corporation+Peenya+Bengaluru"
+  maps_embed: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15548.415008689513!2d77.5198657!3d13.0290645!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3d1f1d8566cd%3A0x7d84de9bbcd8e274!2sS%20S%20Trading%20corporation.!5e0!3m2!1sen!2sin!4v1693638825219!5m2!1sen!2sin"
+
+stats:
+  customers: "4,000+"
+  categories: "400+"
+  states: "5"
+
+markdown: kramdown
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - "assets/img/logo/*.ai"
+  - "assets/img/logo/*.eps"
+  - "assets/img/logo/*.pdf"

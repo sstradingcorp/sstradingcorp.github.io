@@ -1,0 +1,68 @@
+---
+layout: default
+---
+{%- assign g = site.data.catalog | where: "slug", page.group | first %}
+{%- assign c = g.categories | where: "slug", page.category | first %}
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/products/">Products</a><span>/</span><a href="/products/#{{ g.slug }}">{{ g.name }}</a></nav>
+    <h1>{{ c.title }}</h1>
+    <p>{{ g.description }}</p>
+    {%- if g.categories.size > 1 %}
+    <ul class="tabs" aria-label="{{ g.name }} categories">
+      {%- for s in g.categories %}<li><a href="{{ s.url }}"{% if s.slug == c.slug %} aria-current="page"{% endif %}>{{ s.title }}</a></li>{% endfor %}
+    </ul>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="section section-tight">
+  <div class="container">
+    <div class="product-grid">
+      {%- for it in c.items %}
+      <article class="product" data-reveal>
+        <div class="product-media"><img src="{{ it.img }}" alt="{{ it.name }}" loading="{% if forloop.index < 4 %}eager{% else %}lazy{% endif %}" width="360" height="270"></div>
+        <div class="product-body">
+          <h2>{{ it.name }}</h2>
+          {%- if it.materials %}
+          <ul class="tags" aria-label="Available in">
+            {%- assign mats = it.materials | split: ", " %}{% for m in mats %}<li>{{ m }}</li>{% endfor %}
+          </ul>
+          {%- endif %}
+          {%- capture msg %}Hello S S Trading Corporation, I would like a quote for {{ it.name }} ({{ c.title }}). Size / grade / quantity: {% endcapture %}
+          <a class="btn btn-outline btn-sm" href="{% include wa.html text=msg %}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %}Ask for a quote</a>
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+
+    {%- assign stockists = "" | split: "" %}
+    {%- for b in site.data.brands.authorized %}{% if b.stock contains c.slug %}{% assign stockists = stockists | push: b %}{% endif %}{% endfor %}
+    {%- if stockists.size > 0 %}
+    <div class="brand-strip" data-reveal>
+      <h2>Authorized brands for {{ c.title | downcase }}</h2>
+      <ul class="logo-grid logo-grid-sm">
+        {%- for b in stockists %}<li><a href="/brands/#{{ b.slug }}" title="{{ b.name }}"><img src="{{ b.logo }}" alt="{{ b.name }}" loading="lazy" width="150" height="75"></a></li>{% endfor %}
+      </ul>
+    </div>
+    {%- endif %}
+
+    <aside class="cta-band" data-reveal>
+      <div>
+        <h2>Need a size, grade or brand not shown here?</h2>
+        <p>This is a sample of our range. We stock and source standard and special tools to DIN, IS, JIS and ANSI standards.</p>
+      </div>
+      {%- capture msg %}Hello S S Trading Corporation, I am looking for {{ c.title }}: {% endcapture %}
+      <a class="btn btn-accent" href="{% include wa.html text=msg %}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %}Send your requirement</a>
+    </aside>
+  </div>
+</section>
+
+<section class="section section-tint section-tight">
+  <div class="container">
+    <h2 class="h3">Explore other categories</h2>
+    <ul class="chips chips-lg">
+      {%- for og in site.data.catalog %}{% if og.slug != g.slug %}<li><a href="/products/#{{ og.slug }}">{{ og.name }}</a></li>{% endif %}{% endfor %}
+    </ul>
+  </div>
+</section>

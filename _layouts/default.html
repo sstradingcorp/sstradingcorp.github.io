@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- if page.title %}{% assign full_title = page.title | append: " | " | append: site.title %}{% else %}{% assign full_title = site.title | append: " | " | append: site.tagline %}{% endif %}
+  {%- assign desc = page.description | default: site.description | strip_newlines %}
+  <title>{{ full_title }}</title>
+  <meta name="description" content="{{ desc }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+  <meta name="theme-color" content="#1f3a80">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ full_title }}">
+  <meta property="og:description" content="{{ desc }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/assets/img/sstc-preview.jpg">
+  <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/logo/sstc-mark.svg">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/assets/img/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="/assets/js/site.js" defer></script>
+  {%- if page.url == "/" or page.url == "/index.html" %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Store","name":"{{ site.title }}","url":"{{ site.url }}","logo":"{{ site.url }}/assets/img/logo/sstc-logo.png","image":"{{ site.url }}/assets/img/sstc-preview.jpg","telephone":"{{ site.company.phone }}","email":"{{ site.company.email }}","foundingDate":"{{ site.founded }}","openingHours":"Mo-Sa 09:30-18:30","address":{"@type":"PostalAddress","streetAddress":"#2, 1st floor, Special Plot No.19, TVS Cross, 1st Stage, Peenya Industrial Estate","addressLocality":"Bengaluru","addressRegion":"Karnataka","postalCode":"560058","addressCountry":"IN"}}
+  </script>
+  {%- endif %}
+</head>
+<body class="{{ page.body_class }}">
+  <a class="skip" href="#main">Skip to content</a>
+  {% include header.html %}
+  <main id="main">
+    {{ content }}
+  </main>
+  {% include footer.html %}
+  <a class="wa-float" href="{% include wa.html %}" target="_blank" rel="noopener" aria-label="Get a quote on WhatsApp">
+    {% include icon.html name="whatsapp" %}<span>Get a quote</span>
+  </a>
+</body>
+</html>

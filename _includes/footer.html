@@ -1,0 +1,36 @@
+{%- assign year = site.time | date: "%Y" %}
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="/assets/img/logo/sstc-mark-light.svg" alt="" width="54" height="72" loading="lazy">
+      <p><strong>S S Trading Corporation</strong><br>Precision tools, trusted since {{ site.founded }}.</p>
+    </div>
+    <div>
+      <h2>Visit us</h2>
+      <address>
+        {%- for l in site.company.address_lines %}{{ l }}<br>{% endfor %}
+      </address>
+      <p>{{ site.company.hours }}</p>
+    </div>
+    <div>
+      <h2>Talk to us</h2>
+      <ul class="footer-links">
+        <li><a href="tel:{{ site.company.phone_link }}">{% include icon.html name="phone" %}{{ site.company.phone }}</a></li>
+        <li><a href="mailto:{{ site.company.email }}">{% include icon.html name="mail" %}{{ site.company.email }}</a></li>
+        <li><a href="{% include wa.html %}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %}WhatsApp for quotes</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Explore</h2>
+      <ul class="footer-links">
+        <li><a href="/products/">All products</a></li>
+        <li><a href="/brands/">Our brands</a></li>
+        <li><a href="/#about">About us</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; {{ year }} S S Trading Corporation, Bengaluru. All rights reserved.</p>
+  </div>
+</footer>

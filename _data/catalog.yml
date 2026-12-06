@@ -1,0 +1,323 @@
+- slug: holemaking
+  name: "Holemaking"
+  description: "Drills, center drills, reamers and countersinks in HSS, HSS-E, cobalt and carbide."
+  categories:
+  - slug: drills
+    title: "Drills"
+    url: /products/holemaking/drills.html
+    items:
+    - name: "Straight Shank Drills"
+      materials: "HSS, HSS-E, M42-Grade, Carbide"
+      img: /assets/img/products/holemaking/drills/straight-shank-drill.webp
+    - name: "Taper Shank Drills"
+      materials: "HSS, HSS-E, M42-Grade, Carbide"
+      img: /assets/img/products/holemaking/drills/taper-shank-drill.webp
+    - name: "Extra Long Drills"
+      materials: "HSS, HSS-E, M42-Grade, Carbide"
+      img: /assets/img/products/holemaking/drills/extra-long-drill.webp
+  - slug: center-drill
+    title: "Center Drills"
+    url: /products/holemaking/center-drill.html
+    items:
+    - name: "Center Drills"
+      materials: "HSS, HSS-E, M42-Grade, Carbide"
+      img: /assets/img/products/holemaking/center-drills/centre-drill-bits.webp
+    - name: "Long Series Center Drills"
+      materials: "HSS, HSS-E, M42-Grade, Carbide"
+      img: /assets/img/products/holemaking/center-drills/long-series-center-drill.webp
+  - slug: reaming
+    title: "Reamers"
+    url: /products/holemaking/reaming.html
+    items:
+    - name: "Hand Reamer"
+      materials: "HSS, Carbide"
+      img: /assets/img/products/reamer/hand-reamer.webp
+    - name: "Taper Shank Reamer"
+      materials: "HSS, Carbide-tipped"
+      img: /assets/img/products/reamer/taper-shank-reamer.webp
+    - name: "Taper Pin Reamer"
+      materials: "HSS, Carbide"
+      img: /assets/img/products/reamer/taper-pin-reamer.webp
+    - name: "Chucking Reamer"
+      materials: "HSS, Carbide"
+      img: /assets/img/products/reamer/chucking-reamer.webp
+    - name: "Hole Mill"
+      materials: "HSS"
+      img: /assets/img/products/reamer/hole-mill.webp
+  - slug: countersinking
+    title: "Countersinks"
+    url: /products/holemaking/countersinking.html
+    items:
+    - name: "Countersinks"
+      materials: "HSS, Carbide"
+      img: /assets/img/products/countersinking/countersink-1.webp
+    - name: "Countersinks"
+      materials: "HSS, Carbide"
+      img: /assets/img/products/countersinking/countersink-2.webp
+- slug: threading
+  name: "Threading"
+  description: "Taps, dies, thread mills and thread repair kits for every common standard."
+  categories:
+  - slug: taps
+    title: "Taps"
+    url: /products/threading/taps.html
+    items:
+    - name: "Straight Flute Taps"
+      materials: "HSS, HSS-E, PMS, Carbide"
+      img: /assets/img/products/threading/taps/straight-flute-taps.webp
+    - name: "Spiral Point Taps"
+      materials: "HSS, HSS-E, PMS, Carbide"
+      img: /assets/img/products/threading/taps/spiral-point-taps.webp
+    - name: "Spiral Flute 15° Taps"
+      materials: "HSS, HSS-E, PMS, Carbide"
+      img: /assets/img/products/threading/taps/spiral-flute-15-taps.webp
+    - name: "Spiral Flute 35° Taps"
+      materials: "HSS, HSS-E, PMS, Carbide"
+      img: /assets/img/products/threading/taps/spiral-flute-35-taps.webp
+    - name: "Cold-Forming / Fluteless / Roll Taps"
+      materials: "HSS-E, PMS, Carbide"
+      img: /assets/img/products/threading/taps/fluteless-taps.webp
+    - name: "Cast Iron Taps"
+      materials: "HSS-E, PMS, Carbide"
+      img: /assets/img/products/threading/taps/cast-iron-taps.webp
+    - name: "Pipe Taps"
+      materials: "HSS, HSS-E, PMS, Carbide"
+      img: /assets/img/products/threading/taps/pipe-taps.webp
+    - name: "Nut / NIB Taps"
+      materials: "HSS, HSS-E, PMS"
+      img: /assets/img/products/threading/taps/straight-flute-taps.webp
+  - slug: dies
+    title: "Dies"
+    url: /products/threading/dies.html
+    items:
+    - name: "Threading Dies"
+      img: /assets/img/products/threading/dies/hss-round-thread-dies.webp
+  - slug: thread-mills
+    title: "Thread Mills"
+    url: /products/threading/thread-mills.html
+    items:
+    - name: "Thread-Mills"
+      img: /assets/img/products/threading/threadmills/threadmills.webp
+  - slug: thread-repair-helicoil-kits
+    title: "Thread Repair Helicoil Kits"
+    url: /products/threading/thread-repair-helicoil-kits.html
+    items:
+    - name: "Thread Repair Helicoil Kits"
+      img: /assets/img/products/threading/thread-repair-helicoil-kits/helicoil-kits.webp
+- slug: milling
+  name: "Milling"
+  description: "End mills, side-and-face cutters and slitting saws for conventional and CNC machining."
+  categories:
+  - slug: end-mills
+    title: "End Mills"
+    url: /products/milling/end-mills.html
+    items:
+    - name: "Square / Flat End Mills"
+      materials: "HSS, M42-HSS, Carbide"
+      img: /assets/img/products/milling/end-mills/square-end-mill.webp
+    - name: "Roughing End Mills"
+      materials: "M42-HSS, Carbide"
+      img: /assets/img/products/milling/end-mills/roughing-end-mill.webp
+    - name: "Ball Nose End Mills"
+      materials: "HSS, M42-HSS, Carbide"
+      img: /assets/img/products/milling/end-mills/ball-end-mill.webp
+    - name: "Corner Radius / Bull Nose End Mills"
+      materials: "Carbide"
+      img: /assets/img/products/milling/end-mills/radius-end-mill.webp
+    - name: "Tapered End Mills"
+      materials: "Carbide"
+      img: /assets/img/products/milling/end-mills/tapered-end-mill.webp
+    - name: "Router End Mills"
+      materials: "Carbide"
+      img: /assets/img/products/milling/end-mills/router-end-mill.webp
+    - name: "Chamfering Tool"
+      img: /assets/img/products/milling/end-mills/chamfering-end-mill.webp
+    - name: "Ceramic Tool"
+      img: /assets/img/products/milling/end-mills/ceramic-end-mill.webp
+  - slug: side-and-face-cutters
+    title: "Side-and-Face Cutters"
+    url: /products/milling/side-and-face-cutters.html
+    items:
+    - name: "Side-and-Face Cutters"
+      img: /assets/img/products/milling/side-and-face-cutters/side-and-face-cutters.webp
+  - slug: slitting-saws
+    title: "Slitting Saws"
+    url: /products/milling/slitting-saws.html
+    items:
+    - name: "Slitting Saws"
+      img: /assets/img/products/milling/slitting-saws/slitting-saws.webp
+- slug: deburring
+  name: "Deburring"
+  description: "Rotary burrs and hand deburring tools for a clean, safe finish."
+  categories:
+  - slug: rotary-burrs
+    title: "Rotary Burrs"
+    url: /products/deburring/rotary-burrs.html
+    items:
+    - name: "Rotary Burrs"
+      materials: "HSS, Carbide"
+      img: /assets/img/products/deburring/rotary-burrs/rotary-burrs.webp
+  - slug: hand-deburring-tools
+    title: "Hand Deburring Tools"
+    url: /products/deburring/hand-deburring-tools.html
+    items:
+    - name: "Hand Deburring Tools"
+      img: /assets/img/products/deburring/hand-deburring-tools/hand-deburring.webp
+    - name: "Hand Files"
+      img: /assets/img/products/deburring/hand-deburring-tools/hand-files.webp
+- slug: abrasives
+  name: "Abrasives"
+  description: "Coated, non-woven, bonded and diamond abrasives for grinding and finishing."
+  categories:
+  - slug: coated-abrasives
+    title: "Coated Abrasives"
+    url: /products/abrasives/coated-abrasives.html
+    items:
+    - name: "Emery Sheets"
+      img: /assets/img/products/abrasives/coated-abrasives/emery-sheets.webp
+    - name: "Sanding Discs"
+      img: /assets/img/products/abrasives/coated-abrasives/sanding-disc.webp
+    - name: "Flap Discs"
+      img: /assets/img/products/abrasives/coated-abrasives/flap-disc.webp
+  - slug: non-woven-abrasives
+    title: "Non-woven Abrasives"
+    url: /products/abrasives/non-woven-abrasives.html
+    items:
+    - name: "Hand Pads"
+      img: /assets/img/products/abrasives/non-woven/hand-pads.webp
+    - name: "Polishing Wheels"
+      img: /assets/img/products/abrasives/non-woven/polishing-wheel.webp
+    - name: "Polishing Mops"
+      img: /assets/img/products/abrasives/non-woven/polishing-mop.webp
+    - name: "Convolute Wheels"
+      img: /assets/img/products/abrasives/non-woven/convolute-wheel.webp
+  - slug: bonded-abrasives
+    title: "Bonded Abrasives"
+    url: /products/abrasives/bonded-abrasives.html
+    items:
+    - name: "Grinding Wheels"
+      img: /assets/img/products/abrasives/bonded/grinding-wheels.webp
+    - name: "Depressed Center Wheels"
+      img: /assets/img/products/abrasives/bonded/depressed-center-wheel.webp
+    - name: "Cut-off Wheels"
+      img: /assets/img/products/abrasives/bonded/Cut-off-Wheels.webp
+    - name: "Mounted Points"
+      img: /assets/img/products/abrasives/bonded/mounted-points.webp
+  - slug: diamond-abrasives
+    title: "Diamond Abrasives"
+    url: /products/abrasives/diamond-abrasives.html
+    items:
+    - name: "Diamond Files"
+      img: /assets/img/products/abrasives/diamond/diamond-files.webp
+    - name: "Internal Grinding Pins"
+      img: /assets/img/products/abrasives/diamond/internal-grinding-pins.webp
+    - name: "Diamond Lapping Paste"
+      img: /assets/img/products/abrasives/diamond/diamond-lapping-paste.webp
+    - name: "Single Point and Multi Point Diamond Dressers"
+      img: /assets/img/products/abrasives/diamond/diamond-dressers-1.webp
+- slug: measuring
+  name: "Measuring and Gauging"
+  description: "Precision instruments and gauges for inspection and quality control."
+  categories:
+  - slug: measuring-instruments
+    title: "Measuring Instruments"
+    url: /products/measuring-instruments.html
+    items:
+    - name: "Bevel Protractor"
+      img: /assets/img/products/measuring-instruments/Bevel-Protractor.webp
+    - name: "Bore Gauges"
+      img: /assets/img/products/measuring-instruments/Bore-Gages.webp
+    - name: "Calipers"
+      img: /assets/img/products/measuring-instruments/Calipers.webp
+    - name: "Dial Caliper Gauges"
+      img: /assets/img/products/measuring-instruments/Dial-Caliper-Gages.webp
+    - name: "Digital Micrometer"
+      img: /assets/img/products/measuring-instruments/Digital-Micrometer.webp
+    - name: "Height Gauge"
+      img: /assets/img/products/measuring-instruments/Height-Gauge-2.webp
+    - name: "Micrometer"
+      img: /assets/img/products/measuring-instruments/Micrometer.webp
+    - name: "Surface Roughness Tester"
+      img: /assets/img/products/measuring-instruments/Surface-Roughness-Tester.webp
+    - name: "Vernier Caliper"
+      img: /assets/img/products/measuring-instruments/Vernier-Caliper.webp
+    - name: "Comparator Stand"
+      img: /assets/img/products/measuring-instruments/comparator-stand.webp
+    - name: "Electronic Testing Instruments"
+      img: /assets/img/products/measuring-instruments/electronic-test-instruments.webp
+  - slug: gauges
+    title: "Gauges"
+    url: /products/gauges.html
+    items:
+    - name: "Thread Plug Gauges"
+      img: /assets/img/products/gauges/thread-plug-gauges.webp
+    - name: "Thread Ring Gauges"
+      img: /assets/img/products/gauges/thread-ring-gauges.webp
+    - name: "Pin Gauge Set"
+      img: /assets/img/products/gauges/pin-gauge-set.webp
+    - name: "Pin Gauges"
+      img: /assets/img/products/gauges/pin-gauges-2.webp
+- slug: workshop
+  name: "Workshop Essentials"
+  description: "Toolroom accessories, hand tools, pneumatics, lubricants and lifting gear."
+  categories:
+  - slug: tool-room-accessories
+    title: "Tool Room Accessories"
+    url: /products/tool-room-accessories.html
+    items:
+    - name: "CNC Tooling System"
+      img: /assets/img/products/tool-room-accessories/CNC-Tolling-System.webp
+    - name: "Drill Chucks"
+      img: /assets/img/products/tool-room-accessories/Drill-Chucks.webp
+    - name: "Magnetic Base"
+      img: /assets/img/products/tool-room-accessories/Magnetic-Base.webp
+    - name: "Milling Vice"
+      img: /assets/img/products/tool-room-accessories/Milling-Vice.webp
+    - name: "V-Blocks"
+      img: /assets/img/products/tool-room-accessories/V-Blocks.webp
+    - name: "Magnetic Chucks"
+      img: /assets/img/products/tool-room-accessories/magnetic-chuck.webp
+  - slug: hand-tools
+    title: "Hand Tools"
+    url: /products/hand-tools.html
+    items:
+    - name: "Hand Tools"
+      img: /assets/img/products/hand-tools/hand-tools.webp
+    - name: "Fasteners"
+      img: /assets/img/products/hand-tools/fastners.webp
+  - slug: pneumatics
+    title: "Pneumatics"
+    url: /products/pneumatics.html
+    items:
+    - name: "Pneumatic Tools"
+      img: /assets/img/products/pneumatics/pneumatic-tools.webp
+    - name: "Pneumatic Fittings"
+      img: /assets/img/products/pneumatics/pneumatic-fittings.webp
+    - name: "Pneumatic Hoses"
+      img: /assets/img/products/pneumatics/pneumatic-hoses.webp
+  - slug: lubricants-and-coolants
+    title: "Lubricants and Coolants"
+    url: /products/lubricants-and-coolants.html
+    items:
+    - name: "Grease"
+      img: /assets/img/products/tapping-fluids/Grease.webp
+    - name: "Hydraulic Oil"
+      img: /assets/img/products/tapping-fluids/Hydraulic-oil.webp
+    - name: "Tapping Oil"
+      img: /assets/img/products/tapping-fluids/Tapping-oil.webp
+    - name: "Cutting Oil"
+      img: /assets/img/products/tapping-fluids/cutting-oil.webp
+  - slug: wire-rope-and-slings
+    title: "Wire Rope and Slings"
+    url: /products/wire-rope-and-slings.html
+    items:
+    - name: "Wire Ropes"
+      img: /assets/img/products/polyester-slings/wire-ropes.webp
+    - name: "Multi Leg Polyester Slings"
+      img: /assets/img/products/polyester-slings/multi-leg-polyester-sling.webp
+    - name: "Parallel Type"
+      img: /assets/img/products/polyester-slings/Parallel-Type.webp
+    - name: "Polyester Round Slings"
+      img: /assets/img/products/polyester-slings/Polyster-Round-Slings.webp
+    - name: "Polyester Webbing Slings"
+      img: /assets/img/products/polyester-slings/Polyster-Webbing-Slings.webp

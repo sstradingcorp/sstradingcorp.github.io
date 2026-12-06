@@ -1,0 +1,2 @@
+{%- capture wa_text -%}{{ include.text | default: "Hello S S Trading Corporation, I would like a quote." }}{%- endcapture -%}
+https://wa.me/{{ site.company.whatsapp }}?text={{ wa_text | url_encode | replace: '+', '%20' }}

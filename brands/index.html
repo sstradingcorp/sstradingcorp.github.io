@@ -1,0 +1,64 @@
+---
+layout: default
+title: Our Brands
+description: S S Trading Corporation is an authorized distributor for Emkay Tools, OSG, Dormer Pramet, Miranda, CP Gratex, Hittco, Crystal and Turnmax in Bengaluru.
+---
+{%- assign cats = "" | split: "" %}
+{%- for g in site.data.catalog %}{% for c in g.categories %}{% assign cats = cats | push: c %}{% endfor %}{% endfor %}
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Brands</span></nav>
+    <h1>Authorized distributor for leading tool brands</h1>
+    <p>When you buy from an authorized distributor, you get genuine tools with full manufacturer backing. We have represented these brands in Bengaluru for years, and they have recognised us for it.</p>
+  </div>
+</section>
+
+<section class="section section-tight">
+  <div class="container">
+    <ul class="why" data-reveal>
+      <li><strong>Genuine, traceable stock</strong><span>Sourced directly from the manufacturer or its official channel. No grey-market tools.</span></li>
+      <li><strong>Manufacturer warranty and support</strong><span>Technical help and claims go straight back to the brand.</span></li>
+      <li><strong>Latest ranges and pricing</strong><span>Current catalogues, new grades and dealer pricing as soon as they launch.</span></li>
+      <li><strong>Application advice</strong><span>We help you pick the right grade, coating and geometry for the job.</span></li>
+    </ul>
+
+    <div class="brand-list">
+      {%- for b in site.data.brands.authorized %}
+      <article class="brand-card" id="{{ b.slug }}" data-reveal>
+        <div class="brand-logo"><img src="{{ b.logo }}" alt="{{ b.name }} logo" loading="lazy" width="220" height="110"></div>
+        <div class="brand-info">
+          <p class="eyebrow">Authorized distributor</p>
+          <h2>{{ b.name }}</h2>
+          <p>{{ b.summary }}</p>
+          {%- if b.stock %}
+          <p class="label">What we stock</p>
+          <ul class="chips">
+            {%- for s in b.stock %}{% assign c = cats | where: "slug", s | first %}{% if c %}<li><a href="{{ c.url }}">{{ c.title }}</a></li>{% endif %}{% endfor %}
+          </ul>
+          {%- endif %}
+          {%- assign awards = site.data.recognition | where: "brand", b.slug %}
+          {%- if awards.size > 0 %}
+          <ul class="mini-awards">
+            {%- for r in awards %}<li><img src="{{ r.img }}" alt="" loading="lazy" width="44" height="44"><span><strong>{{ r.title }}</strong> {{ r.years }}</span></li>{% endfor %}
+          </ul>
+          {%- endif %}
+          <div class="brand-actions">
+            {%- capture msg %}Hello S S Trading Corporation, I would like the latest {{ b.name }} price list / catalogue for: {% endcapture %}
+            <a class="btn btn-accent btn-sm" href="{% include wa.html text=msg %}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %}Ask for {{ b.name }} prices</a>
+            <a class="btn btn-outline btn-sm" href="{{ b.url }}" target="_blank" rel="noopener">Visit {{ b.name }} {% include icon.html name="arrow" %}</a>
+          </div>
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint section-tight">
+  <div class="container">
+    <h2 class="h3">We also supply</h2>
+    <ul class="logo-grid logo-grid-sm">
+      {%- for b in site.data.brands.others %}<li><span><img src="{{ b.logo }}" alt="{{ b.name }}" loading="lazy" width="150" height="75"></span></li>{% endfor %}
+    </ul>
+  </div>
+</section>
