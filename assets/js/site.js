@@ -31,6 +31,13 @@
     });
   });
 
+  // Years since founding, from the visitor's own date, so it stays right between site rebuilds
+  document.querySelectorAll('[data-since]').forEach(function (el) {
+    var years = String(new Date().getFullYear() - parseInt(el.getAttribute('data-since'), 10));
+    el.setAttribute('data-count', years);
+    el.textContent = years;
+  });
+
   // Reveal on scroll and count-up numbers
   var items = document.querySelectorAll('[data-reveal]');
   var counters = document.querySelectorAll('[data-count]');

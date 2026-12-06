@@ -24,7 +24,7 @@ body_class: home
   </div>
   <div class="container">
     <dl class="stats">
-      <div><dt>Years of service</dt><dd data-count="{{ years }}">{{ years }}</dd></div>
+      <div><dt>Years of service</dt><dd data-count="{{ years }}" data-since="{{ site.founded }}">{{ years }}</dd></div>
       <div><dt>Customers served</dt><dd data-count="{{ site.stats.customers }}">{{ site.stats.customers }}</dd></div>
       <div><dt>Product categories</dt><dd data-count="{{ site.stats.categories }}">{{ site.stats.categories }}</dd></div>
       <div><dt>States supplied</dt><dd data-count="{{ site.stats.states }}">{{ site.stats.states }}</dd></div>
