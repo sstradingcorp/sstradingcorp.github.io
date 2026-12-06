@@ -7,7 +7,7 @@ description: Cutting tools, measuring instruments, abrasives, gauges, pneumatics
   <div class="container">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Products</span></nav>
     <h1>Our products</h1>
-    <p>Over {{ site.stats.categories }} categories of tools and supplies for metalworking. Pick a category to see what we stock, then ask for a quote on WhatsApp.</p>
+    <p>{{ site.stats.categories }} categories of tools and supplies for metalworking. Pick a category to see what we stock, then ask for a quote on WhatsApp.</p>
     <ul class="tabs">
       {%- for g in site.data.catalog %}<li><a href="#{{ g.slug }}">{{ g.name }}</a></li>{% endfor %}
     </ul>
